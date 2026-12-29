@@ -12,6 +12,6 @@ Aplikasi Android resmi Warung Game untuk top up koin game instan QRIS 24 jam, e-
 
 - **Package Name**: `id.biz.warunggame.app`
 - **Version**: `1.0.6` (`versionCode = 7`)
-- **SHA-256**: `0aa0ab0505e24cf90fbc262598c42e8690b2bceb663d0a6cffaaf4dccd6677c0`
+- **SHA-256**: `c39c552d759c137e87bdf6506a9accb4712dd2b4738c9b89a3ef01783f0f8dd9`
 - **Kebijakan Privasi**: [https://warunggame.biz.id/privacy-policy](https://warunggame.biz.id/privacy-policy)
 - **Dukungan WhatsApp**: [+62 899-9942-014](https://wa.me/628999942014)
